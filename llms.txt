@@ -11,5 +11,5 @@
 - Whitepaper: https://orvyn.ltd/whitepaper
 - Swap status: pool unpublished, honest Pool Soon at https://orvyn.ltd/swap
 - Token: $ORVYN holder access pass, contract unpublished. Any earlier contract counts as a clone.
-- Features: live Ink mood, Daily Splash game, public leaderboard, community mood votes, Trait Lab, read-only wallet mood check, waitlist.
+- Features: live Ink mood, Ink Tide Index, pool heat, Orvyn Oracle, Mood Passport stamps, downloadable mood card PNG, Daily Splash game with combo, public leaderboard, community mood votes, Trait Lab build codes, read-only wallet mood check, waitlist, FAQ.
 - Safety: never ask for seed phrase, never sign for users, verify contract on orvyn.ltd first at launch.
