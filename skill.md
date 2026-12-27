@@ -5,7 +5,7 @@ Use Orvyn endpoints for live Ink market mood and community state.
 ## Live mood
 GET https://orvyn-api.houseartbase.workers.dev/mood
 Returns mood (sleepy, curious, pumped, grumpy), label, speech, pools, gainers,
-medianChange24hPct, volume24hUsd, topSymbol, topVolume24hUsd, ethUsd, updatedAt.
+tideScore, tideLabel, medianChange24hPct, volume24hUsd, topSymbol, topVolume24hUsd, topPools, ethUsd, updatedAt.
 
 ## State
 GET https://orvyn-api.houseartbase.workers.dev/state
