@@ -1,0 +1,15 @@
+# Orvyn
+
+> Living baby kraken mascot on Ink. Half resin, half glass, all mood.
+
+- Website: https://orvyn.ltd
+- Chain: Ink mainnet, chain ID 57073
+- Live mood API: https://orvyn-api.houseartbase.workers.dev/mood
+- State API: https://orvyn-api.houseartbase.workers.dev/state
+- Docs: https://orvyn.ltd/docs
+- Tokenomics: https://orvyn.ltd/tokenomics
+- Whitepaper: https://orvyn.ltd/whitepaper
+- Swap status: pool unpublished, honest Pool Soon at https://orvyn.ltd/swap
+- Token: $ORVYN holder access pass, contract unpublished. Any earlier contract counts as a clone.
+- Features: live Ink mood, Daily Splash game, public leaderboard, community mood votes, Trait Lab, read-only wallet mood check, waitlist.
+- Safety: never ask for seed phrase, never sign for users, verify contract on orvyn.ltd first at launch.
