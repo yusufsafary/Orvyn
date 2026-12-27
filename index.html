@@ -1,42 +1,225 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>Orvyn</title>
-    <meta name="description" content="Personalized wellness sessions built from your exact words. Not a library. Yours." />
-    <meta name="robots" content="index, follow" />
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070014">
+<title>Orvyn · Baby Kraken of Ink</title>
+<meta name="description" content="Orvyn is a living baby kraken mascot on Ink. Half resin, half glass, all mood. Daily Splash, live mood, trait lab and holder access.">
+<link rel="canonical" href="https://orvyn.ltd/">
+<link rel="icon" href="/img/avatar-v1.png">
+<link rel="apple-touch-icon" href="/img/avatar-v1.png">
+<link rel="manifest" href="/manifest-v1.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orvyn">
+<meta property="og:title" content="Orvyn · Baby Kraken of Ink">
+<meta property="og:description" content="Orvyn is a living baby kraken mascot on Ink. Half resin, half glass, all mood. Daily Splash, live mood, trait lab and holder access.">
+<meta property="og:url" content="https://orvyn.ltd/">
+<meta property="og:image" content="https://orvyn.ltd/img/og-v1.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Orvyn · Baby Kraken of Ink">
+<meta name="twitter:description" content="Orvyn is a living baby kraken mascot on Ink. Half resin, half glass, all mood. Daily Splash, live mood, trait lab and holder access.">
+<meta name="twitter:image" content="https://orvyn.ltd/img/og-v1.png">
+<link rel="preload" href="/fonts/archivo-black-v1.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/style-v1.css?v=1-20261227-1500">
+</head><body>
+<nav><div class="in">
+ <a class="logo" href="/" aria-label="Orvyn home"><img src="/img/avatar-v1.webp" alt="Orvyn baby kraken" width="46" height="46">orvyn<span>.</span></a>
+ <div class="links"><a href="/#mood">Mood</a><a href="/#splash">Splash</a><a href="/#traits">Traits</a><a href="/tokenomics">Tokenomics</a><a href="/docs">Docs</a></div>
+ <a class="pill" href="/#hold">$ORVYN <b>soon</b></a>
+ <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+<div class="mobile-menu" id="mobileMenu"><a href="/">Home<span>↗</span></a><a href="/#live">Live mood<span>↗</span></a><a href="/#splash">Daily Splash<span>↗</span></a><a href="/#traits">Trait Lab<span>↗</span></a><a href="/#wallet">Wallet check<span>↗</span></a><a href="/tokenomics">Tokenomics<span>↗</span></a><a href="/whitepaper">Whitepaper<span>↗</span></a><a href="/swap">Swap<span>↗</span></a><a href="/docs">Docs<span>↗</span></a><a href="/about">About<span>↗</span></a></div>
+</nav>
 
-    <!-- PWA -->
-    <link rel="manifest" href="/manifest.json" />
-    <meta name="theme-color" content="#07070a" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="Orvyn" />
-    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+<header class="hero" id="top">
+ <div class="hero-grid-lines" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="hero-top">
+   <span class="kicker"><i></i> Living mascot · Ink</span>
+   <span class="coords">Abyss sector · Mood live</span>
+  </div>
+  <h1><span class="ghost" aria-hidden="true">ORVYN</span>ORVYN<em>baby kraken</em></h1>
+  <div class="stage" id="stage">
+   <div class="ring r2" aria-hidden="true"></div>
+   <div class="ring r1" aria-hidden="true"><i></i></div>
+   <span class="anno left"><b>01</b> Resin side</span>
+   <span class="anno right"><b>02</b> Glass side</span>
+   <img class="hero-char" id="heroImg" src="/img/character-v1.webp" alt="Orvyn, a baby kraken with a resin half, a glass half, a lime orbit ring and a lime orb" width="920" height="858" fetchpriority="high">
+  </div>
+  <div class="speech" id="speech"><small>Orvyn says</small><span id="speechText">Half awake. Fully judging.</span></div>
+  <div class="badge-row"><div class="badge"><span class="dot"></span><small>Now feeling</small><span id="badgeMood">Sleepy confident</span></div></div>
+  <p class="sub">Half resin. Half glass. <b>All mood.</b> Orvyn wakes with every launch on Ink, sulks through rugs, glows lime when a pump feels real.</p>
+  <div class="cta">
+   <a class="btn" href="#live">See live mood ↓</a>
+   <a class="btn ghost" href="#splash">Play Daily Splash</a>
+  </div>
+  <div class="hero-stats" aria-label="Orvyn facts">
+   <div><b>04<i>.</i></b><span>Live moods</span></div>
+   <div><b id="waitCount">0</b><span>Waitlist spots</span></div>
+   <div><b>20<i>sec</i></b><span>Daily splash</span></div>
+  </div>
+ </div>
+</header>
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+<main class="wrap">
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Orvyn — Personalized wellness, this moment." />
-    <meta property="og:description" content="Share what you're carrying. A guided session is built precisely for this moment. Not a library. Yours." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/opengraph.jpg" />
+<section id="live" class="reveal">
+ <div class="sec-num">01 · Live Ink mood</div>
+ <h2>Market moves.<br><em>Orvyn reacts.</em></h2>
+ <p class="lede">Live Hookit discover snapshot from Ink, read in public. Volume, green pools, and median change set one honest mood.</p>
+ <div class="live-grid">
+  <div class="live-card"><small>Orvyn now</small><b id="liveMood">Reading Ink…</b><p id="liveSpeech">Tentacles in water.</p></div>
+  <div class="live-card"><small>Volume · top pools</small><b id="liveVolume">…</b><p id="livePools">Counting green pools.</p></div>
+  <div class="live-card"><small>Median change · 24h</small><b id="liveMedian">…</b><p>Outliers ignored. Mood stays honest.</p></div>
+  <div class="live-card"><small>Loudest pool</small><b id="liveTop">…</b><p id="liveTopVol">Listening for splashes.</p></div>
+ </div>
+ <div class="share-row">
+  <button class="btn small" id="refreshMood" type="button">Refresh live mood</button>
+  <button class="btn small white" id="shareMood" type="button">Share mood to X</button>
+ </div>
+ <p class="vote-line" id="liveUpdated">Live feed loading.</p>
+</section>
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Orvyn — Personalized wellness, this moment." />
-    <meta name="twitter:description" content="Share what you're carrying. A guided session is built precisely for this moment." />
-    <meta name="twitter:image" content="/opengraph.jpg" />
+<section id="mood" class="reveal">
+ <div class="sec-num">02 · Mood engine</div>
+ <h2>Tap a mood.<br><em>Orvyn answers.</em></h2>
+ <p class="lede">One tap changes face, orb, speech, and attitude. Every tap also casts one community mood vote for today.</p>
+ <div class="moods" role="group" aria-label="Choose a mood">
+  <button class="mood on" style="--c:#b6e61e" data-key="sleepy" data-m="Sleepy confident" data-s="Half awake. Fully judging." data-t="Half awake, fully judging. Orvyn saw your entry and said nothing." data-f="none" data-a="#b6e61e" data-e="24" data-j="96" data-g="38"><span>Sleepy<small>Judging quietly</small></span><i class="orb"></i></button>
+  <button class="mood" style="--c:#c4a6ff" data-key="curious" data-m="Curious" data-s="New splash. Tentacles up." data-t="Tentacles up. A fresh launch just splashed into Ink." data-f="saturate(1.3) hue-rotate(-8deg)" data-a="#c4a6ff" data-e="68" data-j="54" data-g="61"><span>Curious<small>Launch detected</small></span><i class="orb"></i></button>
+  <button class="mood" style="--c:#f2a7c3" data-key="pumped" data-m="Pumped" data-s="Orb glowing. Dignity gone." data-t="Orb glowing lime. Volume rising, cheeks pink, dignity gone." data-f="saturate(1.55) brightness(1.1)" data-a="#f2a7c3" data-e="98" data-j="12" data-g="100"><span>Pumped<small>Volume rising</small></span><i class="orb"></i></button>
+  <button class="mood" style="--c:#8b5cf6" data-key="grumpy" data-m="Grumpy" data-s="Ink cloud incoming." data-t="Ink cloud incoming. Someone rugged, and Orvyn keeps receipts." data-f="saturate(.45) brightness(.78)" data-a="#8b5cf6" data-e="41" data-j="100" data-g="9"><span>Grumpy<small>Receipts kept</small></span><i class="orb"></i></button>
+ </div>
+ <div class="moodline">
+  <div class="moodline-top">
+   <img src="/img/avatar-v1.webp" alt="Orvyn baby kraken" width="66" height="66">
+   <p id="moodP"><b id="moodName">Sleepy confident.</b> <span id="moodText">Half awake, fully judging. Orvyn saw your entry and said nothing.</span></p>
+  </div>
+  <div class="meters" aria-label="Mood meters">
+   <div class="meter"><span>Energy</span><div class="bar"><div class="fill" id="fillE"></div></div><output id="outE">24</output></div>
+   <div class="meter"><span>Judgment</span><div class="bar"><div class="fill" id="fillJ"></div></div><output id="outJ">96</output></div>
+   <div class="meter"><span>Glow</span><div class="bar"><div class="fill" id="fillG"></div></div><output id="outG">38</output></div>
+  </div>
+ </div>
+ <p class="vote-line" id="voteLine">Community mood votes loading.</p>
+</section>
 
-    <!-- Icons -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<section id="splash" class="reveal">
+ <div class="sec-num">03 · Daily splash</div>
+ <h2>Catch orbs.<br><em>Feed a mood.</em></h2>
+ <p class="lede">Twenty seconds. Tap falling orbs before splashdown. Pink orbs pay double. Post a score, climb a public leaderboard.</p>
+ <div class="game">
+  <div class="game-bar">
+   <div class="score">
+    <span>Score<b class="lime" id="score">0</b></span>
+    <span>Time<b id="timer">20</b></span>
+    <span>Best<b id="best">0</b></span>
+   </div>
+   <button class="btn small" id="startGame" type="button">Start splash</button>
+  </div>
+  <div class="arena" id="arena">
+   <div class="hint" id="gameHint"><div><b>Ready when you are.</b>Orbs fall fast. Tentacles faster.</div></div>
+   <img class="mini" id="miniOrvyn" src="/img/character-v1.webp" alt="" aria-hidden="true" width="300" height="280" loading="lazy">
+  </div>
+ </div>
+ <div class="panel">
+  <h3>Leaderboard</h3>
+  <p>Real scores, saved on Orvyn backend. Display name only, no wallet needed.</p>
+  <form class="form-row" id="scoreForm">
+   <input id="scoreName" type="text" maxlength="24" autocomplete="nickname" placeholder="Display name" aria-label="Display name">
+   <button class="btn small" id="submitScore" type="submit" disabled>Post score</button>
+   <button class="btn small white" id="shareScore" type="button">Share to X</button>
+  </form>
+  <div class="msg" id="scoreMsg" role="status" aria-live="polite"></div>
+  <div class="board" id="board"><div class="board-empty">Leaderboard loading.</div></div>
+ </div>
+</section>
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Syne:wght@300;400;500;600&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<section id="traits" class="reveal">
+ <div class="sec-num">04 · Trait lab</div>
+ <h2>Glass, resin,<br><em>orbit, cheeks.</em></h2>
+ <p class="lede">Preview trait families on Orvyn. Rare moods stay rare, common moods stay charming, every trait carries character.</p>
+ <div class="trait-grid">
+  <div class="trait-stage">
+   <img id="traitImg" src="/img/character-v1.webp" alt="Orvyn trait preview" width="660" height="616" loading="lazy">
+   <div class="trait-name"><span id="traitRarity">Rare · Glass family</span><b id="traitName">Abyss Glass</b></div>
+   <div class="bigword" aria-hidden="true">ORVYN</div>
+  </div>
+  <div class="trait-btns" role="group" aria-label="Choose a trait family">
+   <button class="trait on" data-n="Abyss Glass" data-r="Rare · Glass family" data-f="saturate(1.35) brightness(1.06)"><b>Glass</b><span>Living ink, bubbles, deep violet shine.</span></button>
+   <button class="trait" data-n="Lavender Resin" data-r="Core · Resin family" data-f="saturate(.92) hue-rotate(10deg) brightness(1.08)"><b>Resin</b><span>Soft vinyl calm with sleepy confidence.</span></button>
+   <button class="trait" data-n="Lime Orbit" data-r="Signature · Orbit family" data-f="saturate(1.6) hue-rotate(-14deg)"><b>Orbit</b><span>One ring, one orb, zero subtlety.</span></button>
+   <button class="trait" data-n="Pump Cheeks" data-r="Mood · Cheek family" data-f="saturate(1.45) hue-rotate(-24deg) brightness(1.05)"><b>Cheeks</b><span>Pink proof volume did something.</span></button>
+  </div>
+ </div>
+</section>
+
+<section id="wallet" class="reveal">
+ <div class="sec-num">05 · Wallet mood</div>
+ <h2>Paste a wallet.<br><em>Orvyn judges.</em></h2>
+ <p class="lede">Read-only Ink check. Balance and transaction count come straight from Ink RPC. No signing, no seed phrase, ever.</p>
+ <div class="panel">
+  <form class="form-row" id="walletForm">
+   <input id="walletInput" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="Ink wallet address or explorer link" aria-label="Ink wallet address">
+   <button class="btn small" type="submit">Check mood</button>
+   <a class="btn small ghost" id="walletExplorer" href="https://explorer.inkonchain.com" target="_blank" rel="noopener" style="display:none">Explorer ↗</a>
+  </form>
+  <div class="msg" id="walletMsg" role="status" aria-live="polite"></div>
+  <div class="result-grid" id="walletResult"></div>
+ </div>
+</section>
+
+<section id="play" class="reveal">
+ <div class="sec-num">06 · Simple loop</div>
+ <h2>Play. Collect.<br><em>Hold a mood.</em></h2>
+ <p class="lede">Simple loop, zero homework. Show up daily, keep Orvyn happy, earn traits with real character.</p>
+ <div class="rows">
+  <div class="row"><div class="num">01 · PLAY</div><h3>Daily splash</h3><p>Feed Orvyn, catch falling orbs, keep a streak alive. Twenty seconds, pure charm, public leaderboard.</p><span class="arrow">↗</span></div>
+  <div class="row"><div class="num">02 · COLLECT</div><h3>Mood traits</h3><p>Glass, resin, orbit, and cheek traits grow into stickers and NFT art. Rare moods stay rare.</p><span class="arrow">↗</span></div>
+  <div class="row"><div class="num">03 · HOLD</div><h3>Holder access</h3><p>Early games, trait votes, private drops. Access first, promises kept small and honest.</p><span class="arrow">↗</span></div>
+ </div>
+</section>
+
+<div class="hold reveal" id="hold">
+ <span class="soon">Token coming soon</span>
+ <h2>$ORVYN holder<br><em>access pass</em></h2>
+ <p id="waitCountLine">Waitlist open. Contract address appears here first at launch, nowhere else.</p>
+ <form class="wait" id="waitForm" novalidate>
+  <input id="waitInput" type="text" inputmode="email" autocomplete="email" placeholder="Email or Ink wallet" aria-label="Email or Ink wallet">
+  <input id="waitHoney" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;opacity:0">
+  <button class="btn" type="submit">Join waitlist</button>
+  <button class="btn ghost" id="waitStatusBtn" type="button">Check spot</button>
+ </form>
+ <div class="wait-msg" id="waitMsg" role="status" aria-live="polite"></div>
+</div>
+</main>
+
+<footer>
+ <div class="foot-big">ORVYN<i>.</i></div>
+ <div class="foot-cols">
+  <div>
+   <div class="foot-brand"><img src="/img/avatar-v1.webp" alt="Orvyn baby kraken" width="48" height="48">orvyn.</div>
+   <p>Living baby kraken mascot on Ink. Half resin, half glass, all mood.</p>
+  </div>
+  <div><h4>Project</h4>
+   <a href="/#live">Live mood</a><a href="/#splash">Daily Splash</a><a href="/#traits">Trait Lab</a>
+   <a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/swap">Swap</a>
+  </div>
+  <div><h4>Legal</h4>
+   <a href="/about">About</a><a href="/docs">Docs</a><a href="/terms">Terms of Use</a>
+   <a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a>
+  </div>
+  <div><h4>Contracts</h4>
+   <span>$ORVYN contract unpublished</span>
+   <span>Chain · Ink mainnet 57073</span>
+   <a href="https://explorer.inkonchain.com" target="_blank" rel="noopener">Ink explorer ↗</a>
+   <a href="https://inkonchain.com" target="_blank" rel="noopener">Ink ↗</a>
+  </div>
+ </div>
+ <div class="foot-row">
+  <span>orvyn.ltd</span><span>Baby kraken of Ink</span>
+  <span>Half resin · Half glass · All mood</span>
+  <a href="#top">Back to surface ↑</a>
+ </div>
+</footer>
+<script src="/js/app-v1.js?v=1-20261227-1500" defer></script>
+</body></html>
