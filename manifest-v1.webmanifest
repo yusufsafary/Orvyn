@@ -1,0 +1,10 @@
+{
+ "name": "Orvyn",
+ "short_name": "Orvyn",
+ "description": "Living baby kraken mascot on Ink. Half resin, half glass, all mood.",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#070014",
+ "theme_color": "#070014",
+ "icons": [{"src": "/img/avatar-v1.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]
+}
