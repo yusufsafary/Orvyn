@@ -19,15 +19,15 @@
 <meta name="twitter:description" content="Orvyn is a living baby kraken mascot on Ink. Half resin, half glass, all mood. Daily Splash, live mood, trait lab and holder access.">
 <meta name="twitter:image" content="https://orvyn.ltd/img/og-v1.png">
 <link rel="preload" href="/fonts/archivo-black-v1.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/css/style-v1.css?v=1-20261227-1500">
+<link rel="stylesheet" href="/css/style-v2.css?v=2-20261227-1600">
 </head><body>
 <nav><div class="in">
  <a class="logo" href="/" aria-label="Orvyn home"><img src="/img/avatar-v1.webp" alt="Orvyn baby kraken" width="46" height="46">orvyn<span>.</span></a>
- <div class="links"><a href="/#mood">Mood</a><a href="/#splash">Splash</a><a href="/#traits">Traits</a><a href="/tokenomics">Tokenomics</a><a href="/docs">Docs</a></div>
+ <div class="links"><a href="/#live">Live</a><a href="/#oracle">Oracle</a><a href="/#splash">Splash</a><a href="/#traits">Traits</a><a href="/#passport">Passport</a><a href="/docs">Docs</a></div>
  <a class="pill" href="/#hold">$ORVYN <b>soon</b></a>
  <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
 </div>
-<div class="mobile-menu" id="mobileMenu"><a href="/">Home<span>↗</span></a><a href="/#live">Live mood<span>↗</span></a><a href="/#splash">Daily Splash<span>↗</span></a><a href="/#traits">Trait Lab<span>↗</span></a><a href="/#wallet">Wallet check<span>↗</span></a><a href="/tokenomics">Tokenomics<span>↗</span></a><a href="/whitepaper">Whitepaper<span>↗</span></a><a href="/swap">Swap<span>↗</span></a><a href="/docs">Docs<span>↗</span></a><a href="/about">About<span>↗</span></a></div>
+<div class="mobile-menu" id="mobileMenu"><a href="/">Home<span>↗</span></a><a href="/#live">Live mood<span>↗</span></a><a href="/#oracle">Oracle<span>↗</span></a><a href="/#splash">Daily Splash<span>↗</span></a><a href="/#traits">Trait Lab<span>↗</span></a><a href="/#passport">Mood Passport<span>↗</span></a><a href="/#faq">FAQ<span>↗</span></a><a href="/#wallet">Wallet check<span>↗</span></a><a href="/tokenomics">Tokenomics<span>↗</span></a><a href="/whitepaper">Whitepaper<span>↗</span></a><a href="/swap">Swap<span>↗</span></a><a href="/docs">Docs<span>↗</span></a><a href="/about">About<span>↗</span></a></div>
 </nav>
 
 <header class="hero" id="top">
@@ -51,11 +51,15 @@
   <div class="cta">
    <a class="btn" href="#live">See live mood ↓</a>
    <a class="btn ghost" href="#splash">Play Daily Splash</a>
+   <button class="btn ghost" id="soundBtn" type="button" aria-pressed="false">Sound off</button>
+   <button class="btn ghost" id="soundBtn" type="button" aria-pressed="false">Sound off</button>
+   <button class="btn ghost" id="soundBtn" type="button" aria-pressed="false">Sound off</button>
+   <button class="btn ghost" id="soundBtn" type="button" aria-pressed="false">Sound off</button>
   </div>
   <div class="hero-stats" aria-label="Orvyn facts">
    <div><b>04<i>.</i></b><span>Live moods</span></div>
    <div><b id="waitCount">0</b><span>Waitlist spots</span></div>
-   <div><b>20<i>sec</i></b><span>Daily splash</span></div>
+   <div><b>06<i>.</i></b><span>Passport stamps</span></div>
   </div>
  </div>
 </header>
@@ -72,10 +76,29 @@
   <div class="live-card"><small>Median change · 24h</small><b id="liveMedian">…</b><p>Outliers ignored. Mood stays honest.</p></div>
   <div class="live-card"><small>Loudest pool</small><b id="liveTop">…</b><p id="liveTopVol">Listening for splashes.</p></div>
  </div>
+ <div class="tide-wrap">
+  <div class="tide-card"><small>Ink Tide Index</small>
+   <svg class="tide-gauge" viewBox="0 0 200 118" role="img" aria-label="Ink Tide Index gauge">
+    <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="rgba(196,166,255,.25)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M20 100 A80 80 0 0 1 84 24" fill="none" stroke="#8b5cf6" stroke-width="13" stroke-linecap="round"/>
+    <path d="M116 24 A80 80 0 0 1 180 100" fill="none" stroke="#b6e61e" stroke-width="13" stroke-linecap="round"/>
+    <g class="tide-needle" id="tideNeedle"><line x1="100" y1="100" x2="100" y2="38" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
+    <circle cx="100" cy="100" r="10" fill="#b6e61e"/>
+   </svg>
+   <div class="tide-score" id="tideScore">--<i>/100</i></div>
+   <div class="tide-label" id="tideLabel">Reading tide</div>
+   <p class="tide-note">Median change, green pools, and volume blended into one public number.</p>
+  </div>
+  <div class="heat"><h3>Pool heat</h3><p>Loudest Ink pools right now, straight from live discover data. Green glows, pink sulks.</p>
+   <div class="heat-grid" id="heatGrid"><div class="heat-tile"><b>Reading pools…</b><span>Live feed loading</span></div></div>
+  </div>
+ </div>
  <div class="share-row">
   <button class="btn small" id="refreshMood" type="button">Refresh live mood</button>
   <button class="btn small white" id="shareMood" type="button">Share mood to X</button>
+  <button class="btn small ghost" id="cardBtn" type="button">Download mood card PNG</button>
  </div>
+ <div class="card-msg" id="cardMsg" role="status" aria-live="polite"></div>
  <p class="vote-line" id="liveUpdated">Live feed loading.</p>
 </section>
 
@@ -103,16 +126,39 @@
  <p class="vote-line" id="voteLine">Community mood votes loading.</p>
 </section>
 
+<section id="oracle" class="reveal">
+ <div class="sec-num">03 · Orvyn Oracle</div>
+ <h2>Ask Orvyn.<br><em>Live mood answers.</em></h2>
+ <p class="lede">One question, one judgment, shaped by live Ink mood right now. Entertainment with tentacles, never financial advice.</p>
+ <div class="oracle-panel">
+  <div class="oracle-chat">
+   <img src="/img/avatar-v1.webp" alt="Orvyn baby kraken" width="62" height="62">
+   <div class="oracle-bubble"><small>Orvyn Oracle</small><span id="oracleOut">Ask anything about splashing on Ink today. Orvyn already has an opinion.</span></div>
+  </div>
+  <form class="form-row" id="oracleForm">
+   <input id="oracleInput" type="text" maxlength="140" autocomplete="off" placeholder="Should I splash today?" aria-label="Ask Orvyn Oracle">
+   <button class="btn small" type="submit">Ask Orvyn</button>
+   <button class="btn small white" id="oracleShare" type="button">Share answer to X</button>
+  </form>
+  <div class="oracle-chips">
+   <button class="chip" type="button" data-oracle-q="Should I splash today?">Splash today?</button>
+   <button class="chip" type="button" data-oracle-q="Is Ink pumping or pretending?">Pumping or pretending?</button>
+   <button class="chip" type="button" data-oracle-q="How do I avoid a rug?">Avoid a rug?</button>
+   <button class="chip" type="button" data-oracle-q="What mood is Ink in?">Ink mood?</button>
+  </div>
+ </div>
+</section>
+
 <section id="splash" class="reveal">
- <div class="sec-num">03 · Daily splash</div>
+ <div class="sec-num">04 · Daily splash</div>
  <h2>Catch orbs.<br><em>Feed a mood.</em></h2>
- <p class="lede">Twenty seconds. Tap falling orbs before splashdown. Pink orbs pay double. Post a score, climb a public leaderboard.</p>
+ <p class="lede">Twenty seconds. Tap falling orbs before splashdown. Pink orbs pay double, five catches in a row unlock x2 combo. Post a score, climb a public leaderboard.</p>
  <div class="game">
   <div class="game-bar">
    <div class="score">
     <span>Score<b class="lime" id="score">0</b></span>
     <span>Time<b id="timer">20</b></span>
-    <span>Best<b id="best">0</b></span>
+    <span>Best<b id="best">0</b></span><span>Combo<b class="combo" id="combo">0</b></span><span>Combo<b class="combo" id="combo">0</b></span><span>Combo<b class="combo" id="combo">0</b></span><span>Combo<b class="combo" id="combo">0</b></span>
    </div>
    <button class="btn small" id="startGame" type="button">Start splash</button>
   </div>
@@ -135,7 +181,7 @@
 </section>
 
 <section id="traits" class="reveal">
- <div class="sec-num">04 · Trait lab</div>
+ <div class="sec-num">05 · Trait lab</div>
  <h2>Glass, resin,<br><em>orbit, cheeks.</em></h2>
  <p class="lede">Preview trait families on Orvyn. Rare moods stay rare, common moods stay charming, every trait carries character.</p>
  <div class="trait-grid">
@@ -151,10 +197,46 @@
    <button class="trait" data-n="Pump Cheeks" data-r="Mood · Cheek family" data-f="saturate(1.45) hue-rotate(-24deg) brightness(1.05)"><b>Cheeks</b><span>Pink proof volume did something.</span></button>
   </div>
  </div>
+ <div class="trait-tools" role="group" aria-label="Orb colour">
+  <button class="chip on" type="button" data-orb="Lime" data-glow="rgba(182,230,30,.16)">Lime orb</button>
+  <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
+  <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
+  <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
+  <button class="btn small" id="traitRandom" type="button">Randomize build</button>
+  <span class="trait-code" id="traitCode">ORV-GL-LI-SL</span>
+  <button class="btn small ghost" id="traitCopy" type="button">Copy build code</button>
+ </div>
+ <div class="trait-tools" role="group" aria-label="Orb colour">
+  <button class="chip on" type="button" data-orb="Lime" data-glow="rgba(182,230,30,.16)">Lime orb</button>
+  <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
+  <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
+  <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
+  <button class="btn small" id="traitRandom" type="button">Randomize build</button>
+  <span class="trait-code" id="traitCode">ORV-GL-LI-SL</span>
+  <button class="btn small ghost" id="traitCopy" type="button">Copy build code</button>
+ </div>
+ <div class="trait-tools" role="group" aria-label="Orb colour">
+  <button class="chip on" type="button" data-orb="Lime" data-glow="rgba(182,230,30,.16)">Lime orb</button>
+  <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
+  <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
+  <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
+  <button class="btn small" id="traitRandom" type="button">Randomize build</button>
+  <span class="trait-code" id="traitCode">ORV-GL-LI-SL</span>
+  <button class="btn small ghost" id="traitCopy" type="button">Copy build code</button>
+ </div>
+ <div class="trait-tools" role="group" aria-label="Orb colour">
+  <button class="chip on" type="button" data-orb="Lime" data-glow="rgba(182,230,30,.16)">Lime orb</button>
+  <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
+  <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
+  <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
+  <button class="btn small" id="traitRandom" type="button">Randomize build</button>
+  <span class="trait-code" id="traitCode">ORV-GL-LI-SL</span>
+  <button class="btn small ghost" id="traitCopy" type="button">Copy build code</button>
+ </div>
 </section>
 
 <section id="wallet" class="reveal">
- <div class="sec-num">05 · Wallet mood</div>
+ <div class="sec-num">06 · Wallet mood</div>
  <h2>Paste a wallet.<br><em>Orvyn judges.</em></h2>
  <p class="lede">Read-only Ink check. Balance and transaction count come straight from Ink RPC. No signing, no seed phrase, ever.</p>
  <div class="panel">
@@ -169,13 +251,125 @@
 </section>
 
 <section id="play" class="reveal">
- <div class="sec-num">06 · Simple loop</div>
+ <div class="sec-num">08 · Simple loop</div>
  <h2>Play. Collect.<br><em>Hold a mood.</em></h2>
  <p class="lede">Simple loop, zero homework. Show up daily, keep Orvyn happy, earn traits with real character.</p>
  <div class="rows">
   <div class="row"><div class="num">01 · PLAY</div><h3>Daily splash</h3><p>Feed Orvyn, catch falling orbs, keep a streak alive. Twenty seconds, pure charm, public leaderboard.</p><span class="arrow">↗</span></div>
   <div class="row"><div class="num">02 · COLLECT</div><h3>Mood traits</h3><p>Glass, resin, orbit, and cheek traits grow into stickers and NFT art. Rare moods stay rare.</p><span class="arrow">↗</span></div>
   <div class="row"><div class="num">03 · HOLD</div><h3>Holder access</h3><p>Early games, trait votes, private drops. Access first, promises kept small and honest.</p><span class="arrow">↗</span></div>
+ </div>
+</section>
+
+<section id="passport" class="reveal">
+ <div class="sec-num">09 · Mood Passport</div>
+ <h2>Collect stamps.<br><em>Earn a salute.</em></h2>
+ <p class="lede">Six stamps, earned by actually playing with Orvyn on this device. No wallet, no homework, pure tentacle tourism.</p>
+ <div class="stamps">
+  <div class="stamp" data-stamp="mood"><div class="seal">01</div><b>Mood tapper</b><span>Tap any mood in Mood Engine.</span></div>
+  <div class="stamp" data-stamp="oracle"><div class="seal">02</div><b>Oracle asker</b><span>Ask Orvyn Oracle one question.</span></div>
+  <div class="stamp" data-stamp="splash"><div class="seal">03</div><b>Splasher</b><span>Score in Daily Splash.</span></div>
+  <div class="stamp" data-stamp="trait"><div class="seal">04</div><b>Trait builder</b><span>Build a trait combo in Trait Lab.</span></div>
+  <div class="stamp" data-stamp="wallet"><div class="seal">05</div><b>Wallet judged</b><span>Run one read-only wallet check.</span></div>
+  <div class="stamp" data-stamp="waitlist"><div class="seal">06</div><b>Waitlisted</b><span>Save a $ORVYN waitlist spot.</span></div>
+ </div>
+ <p class="passport-line" id="passportLine">0 / 6 stamps collected.</p>
+</section>
+
+<section id="faq" class="reveal">
+ <div class="sec-num">10 · FAQ</div>
+ <h2>Asked often.<br><em>Answered plainly.</em></h2>
+ <div class="faq">
+  <details><summary>What is Orvyn, exactly?</summary><p>A living baby kraken mascot on Ink. Half lavender resin, half glass filled with living violet ink, reacting in public to live Ink market mood.</p></details>
+  <details><summary>How does live mood work?</summary><p>Backend reads Hookit discover pools on Ink, then median 24h change, green pool ratio, and volume set one mood plus an Ink Tide Index score. Rules stay public in Docs.</p></details>
+  <details><summary>Is $ORVYN live?</summary><p>No. Contract, supply, fees, and pool stay unpublished until launch readiness. Contract address appears on orvyn.ltd first. Earlier contracts count as clones.</p></details>
+  <details><summary>What do holders get?</summary><p>Planned access: early Daily Splash seasons, trait votes, private sticker and NFT drops, holder mood rooms. Access and character first, no yield promises.</p></details>
+  <details><summary>Does wallet check need signing?</summary><p>Never. Wallet mood check reads public Ink RPC balance and transaction count only. No seed phrase, no custody, no signing.</p></details>
+  <details><summary>What is Mood Passport?</summary><p>Six device-local stamps earned across mood taps, Oracle, game, Trait Lab, wallet check, and waitlist. A playful record of showing up.</p></details>
+ </div>
+</section>
+
+<section id="passport" class="reveal">
+ <div class="sec-num">09 · Mood Passport</div>
+ <h2>Collect stamps.<br><em>Earn a salute.</em></h2>
+ <p class="lede">Six stamps, earned by actually playing with Orvyn on this device. No wallet, no homework, pure tentacle tourism.</p>
+ <div class="stamps">
+  <div class="stamp" data-stamp="mood"><div class="seal">01</div><b>Mood tapper</b><span>Tap any mood in Mood Engine.</span></div>
+  <div class="stamp" data-stamp="oracle"><div class="seal">02</div><b>Oracle asker</b><span>Ask Orvyn Oracle one question.</span></div>
+  <div class="stamp" data-stamp="splash"><div class="seal">03</div><b>Splasher</b><span>Score in Daily Splash.</span></div>
+  <div class="stamp" data-stamp="trait"><div class="seal">04</div><b>Trait builder</b><span>Build a trait combo in Trait Lab.</span></div>
+  <div class="stamp" data-stamp="wallet"><div class="seal">05</div><b>Wallet judged</b><span>Run one read-only wallet check.</span></div>
+  <div class="stamp" data-stamp="waitlist"><div class="seal">06</div><b>Waitlisted</b><span>Save a $ORVYN waitlist spot.</span></div>
+ </div>
+ <p class="passport-line" id="passportLine">0 / 6 stamps collected.</p>
+</section>
+
+<section id="faq" class="reveal">
+ <div class="sec-num">10 · FAQ</div>
+ <h2>Asked often.<br><em>Answered plainly.</em></h2>
+ <div class="faq">
+  <details><summary>What is Orvyn, exactly?</summary><p>A living baby kraken mascot on Ink. Half lavender resin, half glass filled with living violet ink, reacting in public to live Ink market mood.</p></details>
+  <details><summary>How does live mood work?</summary><p>Backend reads Hookit discover pools on Ink, then median 24h change, green pool ratio, and volume set one mood plus an Ink Tide Index score. Rules stay public in Docs.</p></details>
+  <details><summary>Is $ORVYN live?</summary><p>No. Contract, supply, fees, and pool stay unpublished until launch readiness. Contract address appears on orvyn.ltd first. Earlier contracts count as clones.</p></details>
+  <details><summary>What do holders get?</summary><p>Planned access: early Daily Splash seasons, trait votes, private sticker and NFT drops, holder mood rooms. Access and character first, no yield promises.</p></details>
+  <details><summary>Does wallet check need signing?</summary><p>Never. Wallet mood check reads public Ink RPC balance and transaction count only. No seed phrase, no custody, no signing.</p></details>
+  <details><summary>What is Mood Passport?</summary><p>Six device-local stamps earned across mood taps, Oracle, game, Trait Lab, wallet check, and waitlist. A playful record of showing up.</p></details>
+ </div>
+</section>
+
+<section id="passport" class="reveal">
+ <div class="sec-num">09 · Mood Passport</div>
+ <h2>Collect stamps.<br><em>Earn a salute.</em></h2>
+ <p class="lede">Six stamps, earned by actually playing with Orvyn on this device. No wallet, no homework, pure tentacle tourism.</p>
+ <div class="stamps">
+  <div class="stamp" data-stamp="mood"><div class="seal">01</div><b>Mood tapper</b><span>Tap any mood in Mood Engine.</span></div>
+  <div class="stamp" data-stamp="oracle"><div class="seal">02</div><b>Oracle asker</b><span>Ask Orvyn Oracle one question.</span></div>
+  <div class="stamp" data-stamp="splash"><div class="seal">03</div><b>Splasher</b><span>Score in Daily Splash.</span></div>
+  <div class="stamp" data-stamp="trait"><div class="seal">04</div><b>Trait builder</b><span>Build a trait combo in Trait Lab.</span></div>
+  <div class="stamp" data-stamp="wallet"><div class="seal">05</div><b>Wallet judged</b><span>Run one read-only wallet check.</span></div>
+  <div class="stamp" data-stamp="waitlist"><div class="seal">06</div><b>Waitlisted</b><span>Save a $ORVYN waitlist spot.</span></div>
+ </div>
+ <p class="passport-line" id="passportLine">0 / 6 stamps collected.</p>
+</section>
+
+<section id="faq" class="reveal">
+ <div class="sec-num">10 · FAQ</div>
+ <h2>Asked often.<br><em>Answered plainly.</em></h2>
+ <div class="faq">
+  <details><summary>What is Orvyn, exactly?</summary><p>A living baby kraken mascot on Ink. Half lavender resin, half glass filled with living violet ink, reacting in public to live Ink market mood.</p></details>
+  <details><summary>How does live mood work?</summary><p>Backend reads Hookit discover pools on Ink, then median 24h change, green pool ratio, and volume set one mood plus an Ink Tide Index score. Rules stay public in Docs.</p></details>
+  <details><summary>Is $ORVYN live?</summary><p>No. Contract, supply, fees, and pool stay unpublished until launch readiness. Contract address appears on orvyn.ltd first. Earlier contracts count as clones.</p></details>
+  <details><summary>What do holders get?</summary><p>Planned access: early Daily Splash seasons, trait votes, private sticker and NFT drops, holder mood rooms. Access and character first, no yield promises.</p></details>
+  <details><summary>Does wallet check need signing?</summary><p>Never. Wallet mood check reads public Ink RPC balance and transaction count only. No seed phrase, no custody, no signing.</p></details>
+  <details><summary>What is Mood Passport?</summary><p>Six device-local stamps earned across mood taps, Oracle, game, Trait Lab, wallet check, and waitlist. A playful record of showing up.</p></details>
+ </div>
+</section>
+
+<section id="passport" class="reveal">
+ <div class="sec-num">09 · Mood Passport</div>
+ <h2>Collect stamps.<br><em>Earn a salute.</em></h2>
+ <p class="lede">Six stamps, earned by actually playing with Orvyn on this device. No wallet, no homework, pure tentacle tourism.</p>
+ <div class="stamps">
+  <div class="stamp" data-stamp="mood"><div class="seal">01</div><b>Mood tapper</b><span>Tap any mood in Mood Engine.</span></div>
+  <div class="stamp" data-stamp="oracle"><div class="seal">02</div><b>Oracle asker</b><span>Ask Orvyn Oracle one question.</span></div>
+  <div class="stamp" data-stamp="splash"><div class="seal">03</div><b>Splasher</b><span>Score in Daily Splash.</span></div>
+  <div class="stamp" data-stamp="trait"><div class="seal">04</div><b>Trait builder</b><span>Build a trait combo in Trait Lab.</span></div>
+  <div class="stamp" data-stamp="wallet"><div class="seal">05</div><b>Wallet judged</b><span>Run one read-only wallet check.</span></div>
+  <div class="stamp" data-stamp="waitlist"><div class="seal">06</div><b>Waitlisted</b><span>Save a $ORVYN waitlist spot.</span></div>
+ </div>
+ <p class="passport-line" id="passportLine">0 / 6 stamps collected.</p>
+</section>
+
+<section id="faq" class="reveal">
+ <div class="sec-num">10 · FAQ</div>
+ <h2>Asked often.<br><em>Answered plainly.</em></h2>
+ <div class="faq">
+  <details><summary>What is Orvyn, exactly?</summary><p>A living baby kraken mascot on Ink. Half lavender resin, half glass filled with living violet ink, reacting in public to live Ink market mood.</p></details>
+  <details><summary>How does live mood work?</summary><p>Backend reads Hookit discover pools on Ink, then median 24h change, green pool ratio, and volume set one mood plus an Ink Tide Index score. Rules stay public in Docs.</p></details>
+  <details><summary>Is $ORVYN live?</summary><p>No. Contract, supply, fees, and pool stay unpublished until launch readiness. Contract address appears on orvyn.ltd first. Earlier contracts count as clones.</p></details>
+  <details><summary>What do holders get?</summary><p>Planned access: early Daily Splash seasons, trait votes, private sticker and NFT drops, holder mood rooms. Access and character first, no yield promises.</p></details>
+  <details><summary>Does wallet check need signing?</summary><p>Never. Wallet mood check reads public Ink RPC balance and transaction count only. No seed phrase, no custody, no signing.</p></details>
+  <details><summary>What is Mood Passport?</summary><p>Six device-local stamps earned across mood taps, Oracle, game, Trait Lab, wallet check, and waitlist. A playful record of showing up.</p></details>
  </div>
 </section>
 
@@ -201,7 +395,7 @@
    <p>Living baby kraken mascot on Ink. Half resin, half glass, all mood.</p>
   </div>
   <div><h4>Project</h4>
-   <a href="/#live">Live mood</a><a href="/#splash">Daily Splash</a><a href="/#traits">Trait Lab</a>
+   <a href="/#live">Live mood</a><a href="/#oracle">Oracle</a><a href="/#splash">Daily Splash</a><a href="/#traits">Trait Lab</a><a href="/#passport">Mood Passport</a><a href="/#faq">FAQ</a>
    <a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/swap">Swap</a>
   </div>
   <div><h4>Legal</h4>
@@ -221,5 +415,5 @@
   <a href="#top">Back to surface ↑</a>
  </div>
 </footer>
-<script src="/js/app-v1.js?v=1-20261227-1500" defer></script>
+<script src="/js/app-v2.js?v=2-20261227-1600" defer></script>
 </body></html>
