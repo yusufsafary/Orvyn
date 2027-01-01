@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070014">
+<title>Orvyn Mood Passport</title>
+<meta name="description" content="Six stamps, wallet mood check and $ORVYN waitlist.">
+<link rel="canonical" href="https://orvyn.ltd/passport">
+<link rel="icon" href="/img/avatar-v5.png">
+<link rel="apple-touch-icon" href="/img/avatar-v5.png">
+<link rel="manifest" href="/manifest-v1.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orvyn">
+<meta property="og:title" content="Orvyn Mood Passport">
+<meta property="og:description" content="Six stamps, wallet mood check and $ORVYN waitlist.">
+<meta property="og:url" content="https://orvyn.ltd/passport">
+<meta property="og:image" content="https://orvyn.ltd/img/og-v5.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Orvyn Mood Passport">
+<meta name="twitter:description" content="Six stamps, wallet mood check and $ORVYN waitlist.">
+<meta name="twitter:image" content="https://orvyn.ltd/img/og-v5.png">
+<link rel="preload" href="/fonts/montserrat-v3.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/style-v5.css?v=5-20270101-1330">
+</head><body>
+<nav><div class="in">
+ <a class="logo" href="/" aria-label="Orvyn home"><img src="/img/avatar-v5.webp" alt="Orvyn baby kraken" width="46" height="46">orvyn<span>.</span></a>
+ <div class="links"><a href="/live">Live</a><a href="/oracle">Oracle</a><a href="/splash">Splash</a><a href="/traits">Traits</a><a href="/passport">Passport</a><a href="/docs">Docs</a></div>
+ <a class="pill" href="/passport#hold">$ORVYN <b>soon</b></a>
+ <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+<div class="mobile-menu" id="mobileMenu"><a href="/">Home<span>↗</span></a><a href="/live">Live mood<span>↗</span></a><a href="/oracle">Oracle<span>↗</span></a><a href="/splash">Daily Splash<span>↗</span></a><a href="/traits">Trait Lab<span>↗</span></a><a href="/passport">Mood Passport<span>↗</span></a><a href="/faq">FAQ<span>↗</span></a><a href="/passport#wallet">Wallet check<span>↗</span></a><a href="/tokenomics">Tokenomics<span>↗</span></a><a href="/whitepaper">Whitepaper<span>↗</span></a><a href="/swap">Swap<span>↗</span></a><a href="/docs">Docs<span>↗</span></a><a href="/about">About<span>↗</span></a></div>
+</nav>
+<main class="wrap" id="top">
+ <header class="page-hero">
+  <img class="page-char" src="/img/character-v5.webp" alt="" aria-hidden="true" width="760" height="709">
+  <span class="kicker"><i></i> Passport</span>
+  <h1>Passport<em>Collect stamps.</em></h1>
+ </header>
+<section id="passport" class="reveal">
+ <div class="sec-num">09 · Mood Passport</div>
+ <h2>Collect stamps.<br><em>Earn a salute.</em></h2>
+ <p class="lede">Six stamps, earned by actually playing with Orvyn on this device. No wallet, no homework, pure tentacle tourism.</p>
+ <div class="stamps">
+  <div class="stamp" data-stamp="mood"><div class="seal">01</div><b>Mood tapper</b><span>Tap any mood in Mood Engine.</span></div>
+  <div class="stamp" data-stamp="oracle"><div class="seal">02</div><b>Oracle asker</b><span>Ask Orvyn Oracle one question.</span></div>
+  <div class="stamp" data-stamp="splash"><div class="seal">03</div><b>Splasher</b><span>Score in Daily Splash.</span></div>
+  <div class="stamp" data-stamp="trait"><div class="seal">04</div><b>Trait builder</b><span>Build a trait combo in Trait Lab.</span></div>
+  <div class="stamp" data-stamp="wallet"><div class="seal">05</div><b>Wallet judged</b><span>Run one read-only wallet check.</span></div>
+  <div class="stamp" data-stamp="waitlist"><div class="seal">06</div><b>Waitlisted</b><span>Save a $ORVYN waitlist spot.</span></div>
+ </div>
+ <p class="passport-line" id="passportLine">0 / 6 stamps collected.</p>
+</section><section id="wallet" class="reveal">
+ <div class="sec-num">06 · Wallet mood</div>
+ <h2>Paste a wallet.<br><em>Orvyn judges.</em></h2>
+ <p class="lede">Read-only Ink check. Balance and transaction count come straight from Ink RPC. No signing, no seed phrase, ever.</p>
+ <div class="panel">
+  <form class="form-row" id="walletForm">
+   <input id="walletInput" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="Ink wallet address or explorer link" aria-label="Ink wallet address">
+   <button class="btn small" type="submit">Check mood</button>
+   <a class="btn small ghost" id="walletExplorer" href="https://explorer.inkonchain.com" target="_blank" rel="noopener" style="display:none">Explorer ↗</a>
+  </form>
+  <div class="msg" id="walletMsg" role="status" aria-live="polite"></div>
+  <div class="result-grid" id="walletResult"></div>
+ </div>
+</section>
+<div class="hold reveal" id="hold">
+ <span class="soon">Token coming soon</span>
+ <h2>$ORVYN holder<br><em>access pass</em></h2>
+ <p id="waitCountLine">Waitlist open. Contract address appears here first at launch, nowhere else.</p>
+ <form class="wait" id="waitForm" novalidate>
+  <input id="waitInput" type="text" inputmode="email" autocomplete="email" placeholder="Email or Ink wallet" aria-label="Email or Ink wallet">
+  <input id="waitHoney" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;opacity:0">
+  <button class="btn" type="submit">Join waitlist</button>
+  <button class="btn ghost" id="waitStatusBtn" type="button">Check spot</button>
+ </form>
+ <div class="wait-msg" id="waitMsg" role="status" aria-live="polite"></div>
+</div>
+</main>
+<footer>
+ <div class="foot-big">ORVYN<i>.</i></div>
+ <div class="foot-cols">
+  <div>
+   <div class="foot-brand"><img src="/img/avatar-v5.webp" alt="Orvyn baby kraken" width="48" height="48">orvyn.</div>
+   <p>Living baby kraken mascot on Ink. Half resin, half glass, all mood.</p>
+  </div>
+  <div><h4>Project</h4>
+   <a href="/live">Live mood</a><a href="/oracle">Oracle</a><a href="/splash">Daily Splash</a><a href="/traits">Trait Lab</a><a href="/passport">Mood Passport</a><a href="/faq">FAQ</a>
+   <a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/swap">Swap</a>
+  </div>
+  <div><h4>Legal</h4>
+   <a href="/about">About</a><a href="/docs">Docs</a><a href="/terms">Terms of Use</a>
+   <a href="/privacy">Privacy Policy</a><a href="/cookies">Cookies</a><a href="/disclaimer">Disclaimer</a>
+  </div>
+  <div><h4>Contracts</h4>
+   <span>$ORVYN contract unpublished</span>
+   <span>Chain · Ink mainnet 57073</span>
+   <a href="https://explorer.inkonchain.com" target="_blank" rel="noopener">Ink explorer ↗</a>
+   <a href="https://inkonchain.com" target="_blank" rel="noopener">Ink ↗</a>
+  </div>
+ </div>
+ <div class="foot-row">
+  <span>orvyn.ltd</span><span>Baby kraken of Ink</span>
+  <span>Half resin · Half glass · All mood</span>
+  <a href="#top">Back to surface ↑</a>
+ </div>
+</footer>
+<script src="/js/app-v5.js?v=5-20270101-1330" defer></script>
+</body></html>
