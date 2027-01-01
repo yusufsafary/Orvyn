@@ -6,6 +6,12 @@
 - Chain: Ink mainnet, chain ID 57073
 - Live mood API: https://orvyn-api.houseartbase.workers.dev/mood
 - State API: https://orvyn-api.houseartbase.workers.dev/state
+- Live mood: https://orvyn.ltd/live
+- Oracle: https://orvyn.ltd/oracle
+- Daily Splash: https://orvyn.ltd/splash
+- Trait Lab: https://orvyn.ltd/traits
+- Mood Passport: https://orvyn.ltd/passport
+- FAQ: https://orvyn.ltd/faq
 - Docs: https://orvyn.ltd/docs
 - Tokenomics: https://orvyn.ltd/tokenomics
 - Whitepaper: https://orvyn.ltd/whitepaper
