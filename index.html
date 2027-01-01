@@ -18,8 +18,8 @@
 <meta name="twitter:title" content="Orvyn · Baby Kraken of Ink">
 <meta name="twitter:description" content="Orvyn is a living baby kraken mascot on Ink. Half resin, half glass, all mood. Daily Splash, live mood, trait lab and holder access.">
 <meta name="twitter:image" content="https://orvyn.ltd/img/og-v1.png">
-<link rel="preload" href="/fonts/archivo-black-v1.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/css/style-v2.css?v=2-20261227-1600">
+<link rel="preload" href="/fonts/montserrat-v3.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/style-v3.css?v=3-20270101-1245">
 </head><body>
 <nav><div class="in">
  <a class="logo" href="/" aria-label="Orvyn home"><img src="/img/avatar-v1.webp" alt="Orvyn baby kraken" width="46" height="46">orvyn<span>.</span></a>
@@ -51,9 +51,6 @@
   <div class="cta">
    <a class="btn" href="#live">See live mood ↓</a>
    <a class="btn ghost" href="#splash">Play Daily Splash</a>
-   <button class="btn ghost" id="soundBtn" type="button" aria-pressed="false">Sound off</button>
-   <button class="btn ghost" id="soundBtn" type="button" aria-pressed="false">Sound off</button>
-   <button class="btn ghost" id="soundBtn" type="button" aria-pressed="false">Sound off</button>
    <button class="btn ghost" id="soundBtn" type="button" aria-pressed="false">Sound off</button>
   </div>
   <div class="hero-stats" aria-label="Orvyn facts">
@@ -158,7 +155,7 @@
    <div class="score">
     <span>Score<b class="lime" id="score">0</b></span>
     <span>Time<b id="timer">20</b></span>
-    <span>Best<b id="best">0</b></span><span>Combo<b class="combo" id="combo">0</b></span><span>Combo<b class="combo" id="combo">0</b></span><span>Combo<b class="combo" id="combo">0</b></span><span>Combo<b class="combo" id="combo">0</b></span>
+    <span>Best<b id="best">0</b></span><span>Combo<b class="combo" id="combo">0</b></span>
    </div>
    <button class="btn small" id="startGame" type="button">Start splash</button>
   </div>
@@ -211,27 +208,18 @@
   <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
   <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
   <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
-  <button class="btn small" id="traitRandom" type="button">Randomize build</button>
-  <span class="trait-code" id="traitCode">ORV-GL-LI-SL</span>
-  <button class="btn small ghost" id="traitCopy" type="button">Copy build code</button>
  </div>
  <div class="trait-tools" role="group" aria-label="Orb colour">
   <button class="chip on" type="button" data-orb="Lime" data-glow="rgba(182,230,30,.16)">Lime orb</button>
   <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
   <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
   <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
-  <button class="btn small" id="traitRandom" type="button">Randomize build</button>
-  <span class="trait-code" id="traitCode">ORV-GL-LI-SL</span>
-  <button class="btn small ghost" id="traitCopy" type="button">Copy build code</button>
  </div>
  <div class="trait-tools" role="group" aria-label="Orb colour">
   <button class="chip on" type="button" data-orb="Lime" data-glow="rgba(182,230,30,.16)">Lime orb</button>
   <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
   <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
   <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
-  <button class="btn small" id="traitRandom" type="button">Randomize build</button>
-  <span class="trait-code" id="traitCode">ORV-GL-LI-SL</span>
-  <button class="btn small ghost" id="traitCopy" type="button">Copy build code</button>
  </div>
 </section>
 
@@ -289,89 +277,11 @@
  </div>
 </section>
 
-<section id="passport" class="reveal">
- <div class="sec-num">09 · Mood Passport</div>
- <h2>Collect stamps.<br><em>Earn a salute.</em></h2>
- <p class="lede">Six stamps, earned by actually playing with Orvyn on this device. No wallet, no homework, pure tentacle tourism.</p>
- <div class="stamps">
-  <div class="stamp" data-stamp="mood"><div class="seal">01</div><b>Mood tapper</b><span>Tap any mood in Mood Engine.</span></div>
-  <div class="stamp" data-stamp="oracle"><div class="seal">02</div><b>Oracle asker</b><span>Ask Orvyn Oracle one question.</span></div>
-  <div class="stamp" data-stamp="splash"><div class="seal">03</div><b>Splasher</b><span>Score in Daily Splash.</span></div>
-  <div class="stamp" data-stamp="trait"><div class="seal">04</div><b>Trait builder</b><span>Build a trait combo in Trait Lab.</span></div>
-  <div class="stamp" data-stamp="wallet"><div class="seal">05</div><b>Wallet judged</b><span>Run one read-only wallet check.</span></div>
-  <div class="stamp" data-stamp="waitlist"><div class="seal">06</div><b>Waitlisted</b><span>Save a $ORVYN waitlist spot.</span></div>
- </div>
- <p class="passport-line" id="passportLine">0 / 6 stamps collected.</p>
-</section>
 
-<section id="faq" class="reveal">
- <div class="sec-num">10 · FAQ</div>
- <h2>Asked often.<br><em>Answered plainly.</em></h2>
- <div class="faq">
-  <details><summary>What is Orvyn, exactly?</summary><p>A living baby kraken mascot on Ink. Half lavender resin, half glass filled with living violet ink, reacting in public to live Ink market mood.</p></details>
-  <details><summary>How does live mood work?</summary><p>Backend reads Hookit discover pools on Ink, then median 24h change, green pool ratio, and volume set one mood plus an Ink Tide Index score. Rules stay public in Docs.</p></details>
-  <details><summary>Is $ORVYN live?</summary><p>No. Contract, supply, fees, and pool stay unpublished until launch readiness. Contract address appears on orvyn.ltd first. Earlier contracts count as clones.</p></details>
-  <details><summary>What do holders get?</summary><p>Planned access: early Daily Splash seasons, trait votes, private sticker and NFT drops, holder mood rooms. Access and character first, no yield promises.</p></details>
-  <details><summary>Does wallet check need signing?</summary><p>Never. Wallet mood check reads public Ink RPC balance and transaction count only. No seed phrase, no custody, no signing.</p></details>
-  <details><summary>What is Mood Passport?</summary><p>Six device-local stamps earned across mood taps, Oracle, game, Trait Lab, wallet check, and waitlist. A playful record of showing up.</p></details>
- </div>
-</section>
 
-<section id="passport" class="reveal">
- <div class="sec-num">09 · Mood Passport</div>
- <h2>Collect stamps.<br><em>Earn a salute.</em></h2>
- <p class="lede">Six stamps, earned by actually playing with Orvyn on this device. No wallet, no homework, pure tentacle tourism.</p>
- <div class="stamps">
-  <div class="stamp" data-stamp="mood"><div class="seal">01</div><b>Mood tapper</b><span>Tap any mood in Mood Engine.</span></div>
-  <div class="stamp" data-stamp="oracle"><div class="seal">02</div><b>Oracle asker</b><span>Ask Orvyn Oracle one question.</span></div>
-  <div class="stamp" data-stamp="splash"><div class="seal">03</div><b>Splasher</b><span>Score in Daily Splash.</span></div>
-  <div class="stamp" data-stamp="trait"><div class="seal">04</div><b>Trait builder</b><span>Build a trait combo in Trait Lab.</span></div>
-  <div class="stamp" data-stamp="wallet"><div class="seal">05</div><b>Wallet judged</b><span>Run one read-only wallet check.</span></div>
-  <div class="stamp" data-stamp="waitlist"><div class="seal">06</div><b>Waitlisted</b><span>Save a $ORVYN waitlist spot.</span></div>
- </div>
- <p class="passport-line" id="passportLine">0 / 6 stamps collected.</p>
-</section>
 
-<section id="faq" class="reveal">
- <div class="sec-num">10 · FAQ</div>
- <h2>Asked often.<br><em>Answered plainly.</em></h2>
- <div class="faq">
-  <details><summary>What is Orvyn, exactly?</summary><p>A living baby kraken mascot on Ink. Half lavender resin, half glass filled with living violet ink, reacting in public to live Ink market mood.</p></details>
-  <details><summary>How does live mood work?</summary><p>Backend reads Hookit discover pools on Ink, then median 24h change, green pool ratio, and volume set one mood plus an Ink Tide Index score. Rules stay public in Docs.</p></details>
-  <details><summary>Is $ORVYN live?</summary><p>No. Contract, supply, fees, and pool stay unpublished until launch readiness. Contract address appears on orvyn.ltd first. Earlier contracts count as clones.</p></details>
-  <details><summary>What do holders get?</summary><p>Planned access: early Daily Splash seasons, trait votes, private sticker and NFT drops, holder mood rooms. Access and character first, no yield promises.</p></details>
-  <details><summary>Does wallet check need signing?</summary><p>Never. Wallet mood check reads public Ink RPC balance and transaction count only. No seed phrase, no custody, no signing.</p></details>
-  <details><summary>What is Mood Passport?</summary><p>Six device-local stamps earned across mood taps, Oracle, game, Trait Lab, wallet check, and waitlist. A playful record of showing up.</p></details>
- </div>
-</section>
 
-<section id="passport" class="reveal">
- <div class="sec-num">09 · Mood Passport</div>
- <h2>Collect stamps.<br><em>Earn a salute.</em></h2>
- <p class="lede">Six stamps, earned by actually playing with Orvyn on this device. No wallet, no homework, pure tentacle tourism.</p>
- <div class="stamps">
-  <div class="stamp" data-stamp="mood"><div class="seal">01</div><b>Mood tapper</b><span>Tap any mood in Mood Engine.</span></div>
-  <div class="stamp" data-stamp="oracle"><div class="seal">02</div><b>Oracle asker</b><span>Ask Orvyn Oracle one question.</span></div>
-  <div class="stamp" data-stamp="splash"><div class="seal">03</div><b>Splasher</b><span>Score in Daily Splash.</span></div>
-  <div class="stamp" data-stamp="trait"><div class="seal">04</div><b>Trait builder</b><span>Build a trait combo in Trait Lab.</span></div>
-  <div class="stamp" data-stamp="wallet"><div class="seal">05</div><b>Wallet judged</b><span>Run one read-only wallet check.</span></div>
-  <div class="stamp" data-stamp="waitlist"><div class="seal">06</div><b>Waitlisted</b><span>Save a $ORVYN waitlist spot.</span></div>
- </div>
- <p class="passport-line" id="passportLine">0 / 6 stamps collected.</p>
-</section>
 
-<section id="faq" class="reveal">
- <div class="sec-num">10 · FAQ</div>
- <h2>Asked often.<br><em>Answered plainly.</em></h2>
- <div class="faq">
-  <details><summary>What is Orvyn, exactly?</summary><p>A living baby kraken mascot on Ink. Half lavender resin, half glass filled with living violet ink, reacting in public to live Ink market mood.</p></details>
-  <details><summary>How does live mood work?</summary><p>Backend reads Hookit discover pools on Ink, then median 24h change, green pool ratio, and volume set one mood plus an Ink Tide Index score. Rules stay public in Docs.</p></details>
-  <details><summary>Is $ORVYN live?</summary><p>No. Contract, supply, fees, and pool stay unpublished until launch readiness. Contract address appears on orvyn.ltd first. Earlier contracts count as clones.</p></details>
-  <details><summary>What do holders get?</summary><p>Planned access: early Daily Splash seasons, trait votes, private sticker and NFT drops, holder mood rooms. Access and character first, no yield promises.</p></details>
-  <details><summary>Does wallet check need signing?</summary><p>Never. Wallet mood check reads public Ink RPC balance and transaction count only. No seed phrase, no custody, no signing.</p></details>
-  <details><summary>What is Mood Passport?</summary><p>Six device-local stamps earned across mood taps, Oracle, game, Trait Lab, wallet check, and waitlist. A playful record of showing up.</p></details>
- </div>
-</section>
 
 <div class="hold reveal" id="hold">
  <span class="soon">Token coming soon</span>
@@ -400,7 +310,7 @@
   </div>
   <div><h4>Legal</h4>
    <a href="/about">About</a><a href="/docs">Docs</a><a href="/terms">Terms of Use</a>
-   <a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a>
+   <a href="/privacy">Privacy Policy</a><a href="/cookies">Cookies</a><a href="/disclaimer">Disclaimer</a>
   </div>
   <div><h4>Contracts</h4>
    <span>$ORVYN contract unpublished</span>
@@ -415,5 +325,5 @@
   <a href="#top">Back to surface ↑</a>
  </div>
 </footer>
-<script src="/js/app-v2.js?v=2-20261227-1600" defer></script>
+<script src="/js/app-v3.js?v=3-20270101-1245" defer></script>
 </body></html>
