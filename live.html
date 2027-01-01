@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070014">
+<title>Orvyn Live Mood · Ink Tide</title>
+<meta name="description" content="Live Ink mood, Ink Tide Index, pool heat and mood engine, read in public by Orvyn.">
+<link rel="canonical" href="https://orvyn.ltd/live">
+<link rel="icon" href="/img/avatar-v5.png">
+<link rel="apple-touch-icon" href="/img/avatar-v5.png">
+<link rel="manifest" href="/manifest-v1.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orvyn">
+<meta property="og:title" content="Orvyn Live Mood · Ink Tide">
+<meta property="og:description" content="Live Ink mood, Ink Tide Index, pool heat and mood engine, read in public by Orvyn.">
+<meta property="og:url" content="https://orvyn.ltd/live">
+<meta property="og:image" content="https://orvyn.ltd/img/og-v5.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Orvyn Live Mood · Ink Tide">
+<meta name="twitter:description" content="Live Ink mood, Ink Tide Index, pool heat and mood engine, read in public by Orvyn.">
+<meta name="twitter:image" content="https://orvyn.ltd/img/og-v5.png">
+<link rel="preload" href="/fonts/montserrat-v3.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/style-v5.css?v=5-20270101-1330">
+</head><body>
+<nav><div class="in">
+ <a class="logo" href="/" aria-label="Orvyn home"><img src="/img/avatar-v5.webp" alt="Orvyn baby kraken" width="46" height="46">orvyn<span>.</span></a>
+ <div class="links"><a href="/live">Live</a><a href="/oracle">Oracle</a><a href="/splash">Splash</a><a href="/traits">Traits</a><a href="/passport">Passport</a><a href="/docs">Docs</a></div>
+ <a class="pill" href="/passport#hold">$ORVYN <b>soon</b></a>
+ <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+<div class="mobile-menu" id="mobileMenu"><a href="/">Home<span>↗</span></a><a href="/live">Live mood<span>↗</span></a><a href="/oracle">Oracle<span>↗</span></a><a href="/splash">Daily Splash<span>↗</span></a><a href="/traits">Trait Lab<span>↗</span></a><a href="/passport">Mood Passport<span>↗</span></a><a href="/faq">FAQ<span>↗</span></a><a href="/passport#wallet">Wallet check<span>↗</span></a><a href="/tokenomics">Tokenomics<span>↗</span></a><a href="/whitepaper">Whitepaper<span>↗</span></a><a href="/swap">Swap<span>↗</span></a><a href="/docs">Docs<span>↗</span></a><a href="/about">About<span>↗</span></a></div>
+</nav>
+<main class="wrap" id="top">
+ <header class="page-hero">
+  <img class="page-char" src="/img/character-v5.webp" alt="" aria-hidden="true" width="760" height="709">
+  <span class="kicker"><i></i> Live mood</span>
+  <h1>Live mood<em>Market moves. Orvyn reacts.</em></h1>
+ </header>
+<section id="live" class="reveal">
+ <div class="sec-num">01 · Live Ink mood</div>
+ <h2>Market moves.<br><em>Orvyn reacts.</em></h2>
+ <p class="lede">Live Hookit discover snapshot from Ink, read in public. Volume, green pools, and median change set one honest mood.</p>
+ <div class="live-grid">
+  <div class="live-card"><small>Orvyn now</small><b id="liveMood">Reading Ink…</b><p id="liveSpeech">Tentacles in water.</p></div>
+  <div class="live-card"><small>Volume · top pools</small><b id="liveVolume">…</b><p id="livePools">Counting green pools.</p></div>
+  <div class="live-card"><small>Median change · 24h</small><b id="liveMedian">…</b><p>Outliers ignored. Mood stays honest.</p></div>
+  <div class="live-card"><small>Loudest pool</small><b id="liveTop">…</b><p id="liveTopVol">Listening for splashes.</p></div>
+ </div>
+ <div class="tide-wrap">
+  <div class="tide-card"><small>Ink Tide Index</small>
+   <svg class="tide-gauge" viewBox="0 0 200 118" role="img" aria-label="Ink Tide Index gauge">
+    <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="rgba(196,166,255,.25)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M20 100 A80 80 0 0 1 84 24" fill="none" stroke="#8b5cf6" stroke-width="13" stroke-linecap="round"/>
+    <path d="M116 24 A80 80 0 0 1 180 100" fill="none" stroke="#e879f9" stroke-width="13" stroke-linecap="round"/>
+    <g class="tide-needle" id="tideNeedle"><line x1="100" y1="100" x2="100" y2="38" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
+    <circle cx="100" cy="100" r="10" fill="#e879f9"/>
+   </svg>
+   <div class="tide-score" id="tideScore">--<i>/100</i></div>
+   <div class="tide-label" id="tideLabel">Reading tide</div>
+   <p class="tide-note">Median change, green pools, and volume blended into one public number.</p>
+  </div>
+  <div class="heat"><h3>Pool heat</h3><p>Loudest Ink pools right now, straight from live discover data. Green glows, pink sulks.</p>
+   <div class="heat-grid" id="heatGrid"><div class="heat-tile"><b>Reading pools…</b><span>Live feed loading</span></div></div>
+  </div>
+ </div>
+ <div class="share-row">
+  <button class="btn small" id="refreshMood" type="button">Refresh live mood</button>
+  <button class="btn small white" id="shareMood" type="button">Share mood to X</button>
+  <button class="btn small ghost" id="cardBtn" type="button">Download mood card PNG</button>
+ </div>
+ <div class="card-msg" id="cardMsg" role="status" aria-live="polite"></div>
+ <p class="vote-line" id="liveUpdated">Live feed loading.</p>
+</section><section id="mood" class="reveal">
+ <div class="sec-num">02 · Mood engine</div>
+ <h2>Tap a mood.<br><em>Orvyn answers.</em></h2>
+ <p class="lede">One tap changes face, orb, speech, and attitude. Every tap also casts one community mood vote for today.</p>
+ <div class="moods" role="group" aria-label="Choose a mood">
+  <button class="mood on" style="--c:#e879f9" data-key="sleepy" data-m="Sleepy confident" data-s="Half awake. Fully judging." data-t="Half awake, fully judging. Orvyn saw your entry and said nothing." data-f="none" data-a="#e879f9" data-e="24" data-j="96" data-g="38"><span>Sleepy<small>Judging quietly</small></span><i class="orb"></i></button>
+  <button class="mood" style="--c:#c4a6ff" data-key="curious" data-m="Curious" data-s="New splash. Tentacles up." data-t="Tentacles up. A fresh launch just splashed into Ink." data-f="saturate(1.3) hue-rotate(-8deg)" data-a="#c4a6ff" data-e="68" data-j="54" data-g="61"><span>Curious<small>Launch detected</small></span><i class="orb"></i></button>
+  <button class="mood" style="--c:#f2a7c3" data-key="pumped" data-m="Pumped" data-s="Orb glowing. Dignity gone." data-t="Orb glowing violet. Volume rising, cheeks pink, dignity gone." data-f="saturate(1.55) brightness(1.1)" data-a="#f2a7c3" data-e="98" data-j="12" data-g="100"><span>Pumped<small>Volume rising</small></span><i class="orb"></i></button>
+  <button class="mood" style="--c:#8b5cf6" data-key="grumpy" data-m="Grumpy" data-s="Ink cloud incoming." data-t="Ink cloud incoming. Someone rugged, and Orvyn keeps receipts." data-f="saturate(.45) brightness(.78)" data-a="#8b5cf6" data-e="41" data-j="100" data-g="9"><span>Grumpy<small>Receipts kept</small></span><i class="orb"></i></button>
+ </div>
+ <div class="moodline">
+  <div class="moodline-top">
+   <img src="/img/avatar-v5.webp" alt="Orvyn baby kraken" width="66" height="66">
+   <p id="moodP"><b id="moodName">Sleepy confident.</b> <span id="moodText">Half awake, fully judging. Orvyn saw your entry and said nothing.</span></p>
+  </div>
+  <div class="meters" aria-label="Mood meters">
+   <div class="meter"><span>Energy</span><div class="bar"><div class="fill" id="fillE"></div></div><output id="outE">24</output></div>
+   <div class="meter"><span>Judgment</span><div class="bar"><div class="fill" id="fillJ"></div></div><output id="outJ">96</output></div>
+   <div class="meter"><span>Glow</span><div class="bar"><div class="fill" id="fillG"></div></div><output id="outG">38</output></div>
+  </div>
+ </div>
+ <p class="vote-line" id="voteLine">Community mood votes loading.</p>
+</section>
+
+</main>
+<footer>
+ <div class="foot-big">ORVYN<i>.</i></div>
+ <div class="foot-cols">
+  <div>
+   <div class="foot-brand"><img src="/img/avatar-v5.webp" alt="Orvyn baby kraken" width="48" height="48">orvyn.</div>
+   <p>Living baby kraken mascot on Ink. Half resin, half glass, all mood.</p>
+  </div>
+  <div><h4>Project</h4>
+   <a href="/live">Live mood</a><a href="/oracle">Oracle</a><a href="/splash">Daily Splash</a><a href="/traits">Trait Lab</a><a href="/passport">Mood Passport</a><a href="/faq">FAQ</a>
+   <a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/swap">Swap</a>
+  </div>
+  <div><h4>Legal</h4>
+   <a href="/about">About</a><a href="/docs">Docs</a><a href="/terms">Terms of Use</a>
+   <a href="/privacy">Privacy Policy</a><a href="/cookies">Cookies</a><a href="/disclaimer">Disclaimer</a>
+  </div>
+  <div><h4>Contracts</h4>
+   <span>$ORVYN contract unpublished</span>
+   <span>Chain · Ink mainnet 57073</span>
+   <a href="https://explorer.inkonchain.com" target="_blank" rel="noopener">Ink explorer ↗</a>
+   <a href="https://inkonchain.com" target="_blank" rel="noopener">Ink ↗</a>
+  </div>
+ </div>
+ <div class="foot-row">
+  <span>orvyn.ltd</span><span>Baby kraken of Ink</span>
+  <span>Half resin · Half glass · All mood</span>
+  <a href="#top">Back to surface ↑</a>
+ </div>
+</footer>
+<script src="/js/app-v5.js?v=5-20270101-1330" defer></script>
+</body></html>
