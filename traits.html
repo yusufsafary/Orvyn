@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070014">
+<title>Orvyn Trait Lab</title>
+<meta name="description" content="Glass, resin, orbit and cheek trait families on Orvyn.">
+<link rel="canonical" href="https://orvyn.ltd/traits">
+<link rel="icon" href="/img/avatar-v5.png">
+<link rel="apple-touch-icon" href="/img/avatar-v5.png">
+<link rel="manifest" href="/manifest-v1.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orvyn">
+<meta property="og:title" content="Orvyn Trait Lab">
+<meta property="og:description" content="Glass, resin, orbit and cheek trait families on Orvyn.">
+<meta property="og:url" content="https://orvyn.ltd/traits">
+<meta property="og:image" content="https://orvyn.ltd/img/og-v5.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Orvyn Trait Lab">
+<meta name="twitter:description" content="Glass, resin, orbit and cheek trait families on Orvyn.">
+<meta name="twitter:image" content="https://orvyn.ltd/img/og-v5.png">
+<link rel="preload" href="/fonts/montserrat-v3.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/style-v5.css?v=5-20270101-1330">
+</head><body>
+<nav><div class="in">
+ <a class="logo" href="/" aria-label="Orvyn home"><img src="/img/avatar-v5.webp" alt="Orvyn baby kraken" width="46" height="46">orvyn<span>.</span></a>
+ <div class="links"><a href="/live">Live</a><a href="/oracle">Oracle</a><a href="/splash">Splash</a><a href="/traits">Traits</a><a href="/passport">Passport</a><a href="/docs">Docs</a></div>
+ <a class="pill" href="/passport#hold">$ORVYN <b>soon</b></a>
+ <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+<div class="mobile-menu" id="mobileMenu"><a href="/">Home<span>↗</span></a><a href="/live">Live mood<span>↗</span></a><a href="/oracle">Oracle<span>↗</span></a><a href="/splash">Daily Splash<span>↗</span></a><a href="/traits">Trait Lab<span>↗</span></a><a href="/passport">Mood Passport<span>↗</span></a><a href="/faq">FAQ<span>↗</span></a><a href="/passport#wallet">Wallet check<span>↗</span></a><a href="/tokenomics">Tokenomics<span>↗</span></a><a href="/whitepaper">Whitepaper<span>↗</span></a><a href="/swap">Swap<span>↗</span></a><a href="/docs">Docs<span>↗</span></a><a href="/about">About<span>↗</span></a></div>
+</nav>
+<main class="wrap" id="top">
+ <header class="page-hero">
+  <img class="page-char" src="/img/character-v5.webp" alt="" aria-hidden="true" width="760" height="709">
+  <span class="kicker"><i></i> Trait Lab</span>
+  <h1>Trait Lab<em>Build a mood.</em></h1>
+ </header>
+<section id="traits" class="reveal">
+ <div class="sec-num">05 · Trait lab</div>
+ <h2>Glass, resin,<br><em>orbit, cheeks.</em></h2>
+ <p class="lede">Preview trait families on Orvyn. Rare moods stay rare, common moods stay charming, every trait carries character.</p>
+ <div class="trait-grid">
+  <div class="trait-stage">
+   <img id="traitImg" src="/img/character-v5.webp" alt="Orvyn trait preview" width="660" height="616" loading="lazy">
+   <div class="trait-name"><span id="traitRarity">Rare · Glass family</span><b id="traitName">Abyss Glass</b></div>
+   <div class="bigword" aria-hidden="true">ORVYN</div>
+  </div>
+  <div class="trait-btns" role="group" aria-label="Choose a trait family">
+   <button class="trait on" data-n="Abyss Glass" data-r="Rare · Glass family" data-f="saturate(1.35) brightness(1.06)"><b>Glass</b><span>Living ink, bubbles, deep violet shine.</span></button>
+   <button class="trait" data-n="Lavender Resin" data-r="Core · Resin family" data-f="saturate(.92) hue-rotate(10deg) brightness(1.08)"><b>Resin</b><span>Soft vinyl calm with sleepy confidence.</span></button>
+   <button class="trait" data-n="Violet Orbit" data-r="Signature · Orbit family" data-f="saturate(1.6) hue-rotate(-14deg)"><b>Orbit</b><span>One ring, one orb, zero subtlety.</span></button>
+   <button class="trait" data-n="Pump Cheeks" data-r="Mood · Cheek family" data-f="saturate(1.45) hue-rotate(-24deg) brightness(1.05)"><b>Cheeks</b><span>Pink proof volume did something.</span></button>
+  </div>
+ </div>
+ <div class="trait-tools" role="group" aria-label="Orb colour">
+  <button class="chip on" type="button" data-orb="Violet" data-glow="rgba(232,121,249,.16)">Violet orb</button>
+  <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
+  <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
+  <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
+  <button class="btn small" id="traitRandom" type="button">Randomize build</button>
+  <span class="trait-code" id="traitCode">ORV-GL-LI-SL</span>
+  <button class="btn small ghost" id="traitCopy" type="button">Copy build code</button>
+ </div>
+ <div class="trait-tools" role="group" aria-label="Orb colour">
+  <button class="chip on" type="button" data-orb="Violet" data-glow="rgba(232,121,249,.16)">Violet orb</button>
+  <button class="chip" type="button" data-orb="Pink" data-glow="rgba(242,167,195,.18)">Pink orb</button>
+  <button class="chip" type="button" data-orb="Lavender" data-glow="rgba(196,166,255,.2)">Lavender orb</button>
+  <button class="chip" type="button" data-orb="Gold" data-glow="rgba(242,201,76,.16)">Gold orb</button>
+ </div>
+ 
+ 
+</section>
+
+</main>
+<footer>
+ <div class="foot-big">ORVYN<i>.</i></div>
+ <div class="foot-cols">
+  <div>
+   <div class="foot-brand"><img src="/img/avatar-v5.webp" alt="Orvyn baby kraken" width="48" height="48">orvyn.</div>
+   <p>Living baby kraken mascot on Ink. Half resin, half glass, all mood.</p>
+  </div>
+  <div><h4>Project</h4>
+   <a href="/live">Live mood</a><a href="/oracle">Oracle</a><a href="/splash">Daily Splash</a><a href="/traits">Trait Lab</a><a href="/passport">Mood Passport</a><a href="/faq">FAQ</a>
+   <a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/swap">Swap</a>
+  </div>
+  <div><h4>Legal</h4>
+   <a href="/about">About</a><a href="/docs">Docs</a><a href="/terms">Terms of Use</a>
+   <a href="/privacy">Privacy Policy</a><a href="/cookies">Cookies</a><a href="/disclaimer">Disclaimer</a>
+  </div>
+  <div><h4>Contracts</h4>
+   <span>$ORVYN contract unpublished</span>
+   <span>Chain · Ink mainnet 57073</span>
+   <a href="https://explorer.inkonchain.com" target="_blank" rel="noopener">Ink explorer ↗</a>
+   <a href="https://inkonchain.com" target="_blank" rel="noopener">Ink ↗</a>
+  </div>
+ </div>
+ <div class="foot-row">
+  <span>orvyn.ltd</span><span>Baby kraken of Ink</span>
+  <span>Half resin · Half glass · All mood</span>
+  <a href="#top">Back to surface ↑</a>
+ </div>
+</footer>
+<script src="/js/app-v5.js?v=5-20270101-1330" defer></script>
+</body></html>
